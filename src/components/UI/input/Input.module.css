@@ -1,0 +1,31 @@
+.genInput {
+    width: 345px;
+    height: 41px;
+    border: 1px solid var(--basic-primities-color-gray-grey-2);
+    border-radius: var(--tokens-radiuses-button);
+    padding: var(--tokens-paddings-gaps-input-in-vertical) var(--tokens-paddings-gaps-input-in-horisontal);
+    font-family: var(--regular-text-font-family);
+    font-size: var(--regular-text-font-size);
+    font-weight: var(--regular-text-font-weight);
+    line-height: var(--regular-text-line-height);
+    color: var(--tokens-colors-text-basic);
+    background-color: var(--basic-primities-color-basic-white);
+    outline: none;
+}
+
+.genInput:focus {
+    outline: none;
+}
+
+.genInput::placeholder {
+    color: var(--tokens-colors-text-disable);
+}
+
+.genInputError {
+    border-color: var(--tokens-colors-input-error-border);
+    background-color: var(--tokens-colors-input-error-bg);
+}
+
+.genInputError::placeholder {
+    color: var(--tokens-colors-text-negative);
+}

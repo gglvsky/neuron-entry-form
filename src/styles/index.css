@@ -1,0 +1,41 @@
+.App {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    width: 100vw;
+    background-color: var(--tokens-colors-BG-main);
+    font-family: var(--basic-primities-font-family-basic);
+    font-size: var(--basic-primities-font-size-basic);
+    font-weight: var(--basic-primities-font-weight-basic);
+    line-height: var(--basic-primities-line-height-basic);
+}
+
+.forgotPasswordInfo {
+    padding-top: 41px;
+    padding-bottom: 60px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.backToLoginLink {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 345px;
+    height: 41px;
+    margin-top: var(--tokens-paddings-gaps-input-in-vertical);
+    background-color: var(--tokens-colors-BG-main);
+    color: var(--basic-primities-color-blue-blue-6);
+    font-family: var(--semibold-text-font-family);
+    font-size: var(--semibold-text-font-size);
+    font-weight: var(--semibold-text-font-weight);
+    line-height: var(--semibold-text-line-height);
+    text-decoration: none;
+    border: none;
+    border-radius: var(--tokens-radiuses-button);
+    cursor: pointer;
+}

@@ -1,0 +1,23 @@
+.btn {
+    background-color: var(--basic-primities-color-blue-blue-6);
+    color: var(--basic-primities-color-basic-white);
+    border: none;
+    border-radius: var(--tokens-radiuses-button);
+    padding: var(--tokens-paddings-gaps-button-desktop-d-vertical) var(--tokens-paddings-gaps-button-desktop-d-horisontal);
+    font-family: var(--semibold-text-font-family);
+    font-size: var(--semibold-text-font-size);
+    font-weight: var(--semibold-text-font-weight);
+    line-height: var(--semibold-text-line-height);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 345px;
+    height: 41px;
+}
+
+.btn img {
+    width: 1em;
+    height: 1em;
+    margin-right: var(--basic-primities-ems-2-em-8);
+    filter: brightness(0) invert(1);
+    vertical-align: -2px;
+}
